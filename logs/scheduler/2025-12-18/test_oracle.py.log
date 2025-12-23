@@ -1,0 +1,100 @@
+[2025-12-18T19:58:59.601+0000] {processor.py:186} INFO - Started process (PID=244) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:58:59.604+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T19:58:59.608+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:58:59.607+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:58:59.696+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:00.674+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.673+0000] {override.py:1911} INFO - Created Permission View: can edit on DAG:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.693+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.693+0000] {override.py:1911} INFO - Created Permission View: can read on DAG:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.715+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.714+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.739+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.738+0000] {override.py:1911} INFO - Created Permission View: can create on DAG Run:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.756+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.756+0000] {override.py:1911} INFO - Created Permission View: can read on DAG Run:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.775+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.775+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG Run:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.789+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.789+0000] {override.py:1911} INFO - Created Permission View: menu access on DAG Run:teste_conexao_oracle_v1
+[2025-12-18T19:59:00.791+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.790+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T19:59:00.824+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.824+0000] {dag.py:3262} INFO - Creating ORM DAG for teste_conexao_oracle_v1
+[2025-12-18T19:59:00.826+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:00.825+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T19:59:00.875+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 1.290 seconds
+[2025-12-18T19:59:30.948+0000] {processor.py:186} INFO - Started process (PID=251) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:30.950+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T19:59:30.954+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:30.953+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:30.966+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:30.999+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:30.998+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T19:59:31.020+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:31.019+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T19:59:31.049+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.110 seconds
+[2025-12-18T19:59:55.117+0000] {processor.py:186} INFO - Started process (PID=258) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:55.120+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T19:59:55.126+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:55.125+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:55.159+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T19:59:55.219+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:55.218+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T19:59:55.267+0000] {logging_mixin.py:190} INFO - [2025-12-18T19:59:55.267+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T19:59:55.325+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.226 seconds
+[2025-12-18T20:00:25.813+0000] {processor.py:186} INFO - Started process (PID=265) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:00:25.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:00:25.819+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:00:25.818+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:00:25.841+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:00:25.887+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:00:25.886+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:00:25.927+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:00:25.920+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T20:00:25.977+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.180 seconds
+[2025-12-18T20:00:57.733+0000] {processor.py:186} INFO - Started process (PID=272) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:00:57.735+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:00:57.738+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:00:57.738+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:00:57.755+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:00:57.793+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:00:57.792+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:00:57.812+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:00:57.812+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T20:00:57.839+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.114 seconds
+[2025-12-18T20:01:33.723+0000] {processor.py:186} INFO - Started process (PID=280) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:33.747+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:01:33.782+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:33.775+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:34.337+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:34.809+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:34.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:01:35.282+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:35.282+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T20:01:35.375+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 1.773 seconds
+[2025-12-18T20:01:53.663+0000] {processor.py:186} INFO - Started process (PID=287) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:53.665+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:01:53.668+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:53.667+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:53.682+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v1' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:53.750+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:53.750+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:01:53.769+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:53.768+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v1 to None, run_after=None
+[2025-12-18T20:01:53.796+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.141 seconds
+[2025-12-18T20:01:59.177+0000] {processor.py:186} INFO - Started process (PID=288) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:59.178+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:01:59.185+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.184+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:59.228+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v2' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:01:59.589+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.588+0000] {override.py:1911} INFO - Created Permission View: can edit on DAG:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.606+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.605+0000] {override.py:1911} INFO - Created Permission View: can read on DAG:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.616+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.616+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.629+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.628+0000] {override.py:1911} INFO - Created Permission View: can create on DAG Run:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.641+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.640+0000] {override.py:1911} INFO - Created Permission View: can read on DAG Run:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.651+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.651+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG Run:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.659+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.659+0000] {override.py:1911} INFO - Created Permission View: menu access on DAG Run:teste_conexao_oracle_v2
+[2025-12-18T20:01:59.661+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.661+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:01:59.685+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.685+0000] {dag.py:3262} INFO - Creating ORM DAG for teste_conexao_oracle_v2
+[2025-12-18T20:01:59.687+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:01:59.686+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v2 to None, run_after=None
+[2025-12-18T20:01:59.714+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.547 seconds
+[2025-12-18T20:02:29.942+0000] {processor.py:186} INFO - Started process (PID=295) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:02:29.953+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:02:29.956+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:02:29.956+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:02:29.968+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v2' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:02:30.001+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:02:30.000+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:02:30.020+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:02:30.020+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v2 to None, run_after=None
+[2025-12-18T20:02:30.051+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.117 seconds
+[2025-12-18T20:03:00.957+0000] {processor.py:186} INFO - Started process (PID=302) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:03:00.963+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:03:00.968+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:03:00.967+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:03:00.981+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v2' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:03:01.017+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:03:01.016+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:03:01.038+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:03:01.037+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v2 to None, run_after=None
+[2025-12-18T20:03:01.069+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.121 seconds
+[2025-12-18T20:03:31.990+0000] {processor.py:186} INFO - Started process (PID=309) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:03:31.992+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:03:31.994+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:03:31.993+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:03:32.008+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v2' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:03:32.041+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:03:32.040+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:03:32.062+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:03:32.062+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v2 to None, run_after=None
+[2025-12-18T20:03:32.095+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.113 seconds
+[2025-12-18T20:04:02.450+0000] {processor.py:186} INFO - Started process (PID=316) to work on /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:04:02.452+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/test_oracle.py for tasks to queue
+[2025-12-18T20:04:02.454+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:04:02.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:04:02.470+0000] {processor.py:925} INFO - DAG(s) 'teste_conexao_oracle_v2' retrieved from /opt/airflow/dags/test_oracle.py
+[2025-12-18T20:04:02.514+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:04:02.513+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T20:04:02.540+0000] {logging_mixin.py:190} INFO - [2025-12-18T20:04:02.540+0000] {dag.py:4180} INFO - Setting next_dagrun for teste_conexao_oracle_v2 to None, run_after=None
+[2025-12-18T20:04:02.573+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/test_oracle.py took 0.134 seconds

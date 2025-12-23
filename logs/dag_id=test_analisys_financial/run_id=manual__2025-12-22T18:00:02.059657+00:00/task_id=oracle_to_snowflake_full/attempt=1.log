@@ -1,0 +1,47 @@
+[2025-12-22T18:00:10.539+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-12-22T18:00:10.586+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: test_analisys_financial.oracle_to_snowflake_full manual__2025-12-22T18:00:02.059657+00:00 [queued]>
+[2025-12-22T18:00:10.608+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: test_analisys_financial.oracle_to_snowflake_full manual__2025-12-22T18:00:02.059657+00:00 [queued]>
+[2025-12-22T18:00:10.609+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-12-22T18:00:10.645+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): oracle_to_snowflake_full> on 2025-12-22 18:00:02.059657+00:00
+[2025-12-22T18:00:10.692+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=1137) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-12-22T18:00:10.729+0000] {standard_task_runner.py:72} INFO - Started process 1140 to run task
+[2025-12-22T18:00:10.741+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'test_analisys_financial', 'oracle_to_snowflake_full', 'manual__2025-12-22T18:00:02.059657+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/test_analisys_financial.py', '--cfg-path', '/tmp/tmpf4fh8a51']
+[2025-12-22T18:00:10.868+0000] {standard_task_runner.py:105} INFO - Job 7: Subtask oracle_to_snowflake_full
+[2025-12-22T18:00:11.329+0000] {task_command.py:467} INFO - Running <TaskInstance: test_analisys_financial.oracle_to_snowflake_full manual__2025-12-22T18:00:02.059657+00:00 [running]> on host 0d17fe8bbd66
+[2025-12-22T18:00:11.536+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='test_analisys_financial' AIRFLOW_CTX_TASK_ID='oracle_to_snowflake_full' AIRFLOW_CTX_EXECUTION_DATE='2025-12-22T18:00:02.059657+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-22T18:00:02.059657+00:00'
+[2025-12-22T18:00:11.540+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-12-22T18:00:11.595+0000] {logging_mixin.py:190} INFO - Transferindo dados
+[2025-12-22T18:00:11.631+0000] {base.py:84} INFO - Retrieving connection 'oracle_financial'
+[2025-12-22T18:00:11.730+0000] {sql.py:544} INFO - Running statement: 
+        SELECT
+            FILIAL,
+            TITULO,
+            NUMPARCELA,
+            NDO,
+            EMPRESA,
+            RATEIO,
+            VALOR,
+            COD_CLASSIFICACAO
+        FROM HISTREC_NDO
+        WHERE ROWNUM <= 100, parameters: None
+[2025-12-22T18:00:11.739+0000] {sql.py:553} INFO - Rows affected: 0
+[2025-12-22T18:00:11.759+0000] {logging_mixin.py:190} INFO - Total de registros: 100
+[2025-12-22T18:00:11.797+0000] {base.py:84} INFO - Retrieving connection 'snowflake_default'
+[2025-12-22T18:00:11.803+0000] {connection.py:414} INFO - Snowflake Connector for Python Version: 3.12.3, Python Version: 3.12.7, Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[2025-12-22T18:00:11.806+0000] {connection.py:1197} INFO - Connecting to GLOBAL Snowflake domain
+[2025-12-22T18:00:11.807+0000] {connection.py:1278} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-12-22T18:00:14.414+0000] {cursor.py:1166} INFO - Number of results in first chunk: 1
+[2025-12-22T18:00:14.596+0000] {cursor.py:1166} INFO - Number of results in first chunk: 1
+[2025-12-22T18:00:14.606+0000] {base.py:84} INFO - Retrieving connection 'snowflake_default'
+[2025-12-22T18:01:05.107+0000] {cursor.py:1166} INFO - Number of results in first chunk: 1
+[2025-12-22T18:01:05.108+0000] {connection.py:789} INFO - closed
+[2025-12-22T18:01:05.263+0000] {connection.py:795} INFO - No async queries seem to be running, deleting session
+[2025-12-22T18:01:05.435+0000] {sql.py:685} INFO - Done loading. Loaded a total of 100 rows into PROJETO_FINANCEIRO.PUBLIC.HISTREC_NDO
+[2025-12-22T18:01:05.444+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-12-22T18:01:05.486+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-12-22T18:01:05.488+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=test_analisys_financial, task_id=oracle_to_snowflake_full, run_id=manual__2025-12-22T18:00:02.059657+00:00, execution_date=20251222T180002, start_date=20251222T180010, end_date=20251222T180105
+[2025-12-22T18:01:05.577+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-12-22T18:01:05.606+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-12-22T18:01:05.611+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
